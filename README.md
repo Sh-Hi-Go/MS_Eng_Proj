@@ -8,9 +8,9 @@ MS enage 2022
 
 
 ### Brief Overview
-![Slide 1](ppt_slides/MS_ppt (1)_page-0002.jpg)
-![Slide 2](ppt_slides/MS_ppt (1)_page-0003.jpg)
-![Slide 3](ppt_slides/MS_ppt (1)_page-0004.jpg)
-![Slide 4](ppt_slides/MS_ppt (1)_page-0005.jpg)
-![Slide 5](ppt_slides/MS_ppt (1)_page-0006.jpg)
-![Slide 6](ppt_slides/MS_ppt (1)_page-0007.jpg)
+![Slide 1](./ppt_slides/MS_ppt (1)_page-0002.jpg)
+![Slide 2](./ppt_slides/MS_ppt (1)_page-0003.jpg)
+![Slide 3](./ppt_slides/MS_ppt (1)_page-0004.jpg)
+![Slide 4](./ppt_slides/MS_ppt (1)_page-0005.jpg)
+![Slide 5](./ppt_slides/MS_ppt (1)_page-0006.jpg)
+![Slide 6](./ppt_slides/MS_ppt (1)_page-0007.jpg)
